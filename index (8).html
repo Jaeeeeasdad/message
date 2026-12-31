@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A New Year letter</title>
+<meta name="claude:search" content="A New Year greeting letter in maroon and gold. Tap the sealed envelope to open it, then tap the letter to flip it over.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Great+Vibes&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <button id="envelope" class="envelope" type="button" aria-label="Open the envelope">
+    <span class="back"></span>
+    <span class="peek"></span>
+    <span class="pocket"></span>
+    <span class="flap"></span>
+    <span class="seal">’27</span>
+  </button>
+
+  <button id="letter" class="letter" type="button" hidden>
+    <span class="card">
+      <span class="face front">
+        <span class="script">Happy New Year po!</span>
+        <span class="message">Wishing you and the whole family happiness, good health and abundance in blessing in the coming year.</span>
+        <span class="year">2027</span>
+      </span>
+      <span class="face reverse" aria-hidden="true">
+        <span class="big">2027</span>
+        <span class="script">Cheers to a blessed year</span>
+      </span>
+    </span>
+  </button>
+
+  <p id="hint" aria-live="polite">Tap the seal to open</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
